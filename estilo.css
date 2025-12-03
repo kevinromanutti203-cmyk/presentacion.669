@@ -1,0 +1,181 @@
+/* 
+   Reset y estilo general
+*/
+* {
+  box-sizing: border-box; /* Todas las cajas incluyen padding y borde en width/height */
+}
+
+body {
+  background-color: #f4f4f9;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* 
+   Encabezado principal
+*/
+header {
+  background: #f2f3f7 url("img/HEADER.jpeg") no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  text-align: center;
+  padding: 50px 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(243, 241, 241, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* 
+   Secciones
+*/
+section {
+  display: flex; /* cajas con flexbox */
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+
+  padding: 25px 20px;
+  margin: 20px auto;
+  max-width: 1000px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* 
+   Subtítulos
+*/
+h2 {
+  color: #d32f2f;
+  font-size: 22px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #1976d2;
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* 
+   Imágenes dentro de secciones
+*/
+section img {
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* 
+   Listas
+*/
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+  position: relative;
+}
+
+li::before {
+  content: '•';
+  color: #1976d2;
+  position: absolute;
+  left: -15px;
+}
+
+/* 
+   Listas estilo Bootstrap
+*/
+.list-group-item {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 15px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.list-group-item:hover {
+  background-color: #e3f2fd;
+  transform: translateX(5px);
+}
+
+/* 
+   Imágenes fluidas
+*/
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.img-fluid:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* 
+   Responsividad
+*/
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  section img {
+    margin: 0 auto 20px;
+    max-width: 100%;
+  }
+}
+
+/* 
+   Footer
+*/
+footer {
+  background-color: #0a174e; 
+  color: #fff;             
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.destacado {
+  color: #d32f2f;
+  font-weight: bold;
+}
